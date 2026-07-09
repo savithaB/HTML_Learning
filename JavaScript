@@ -1,1 +1,2 @@
-
+Javascript was originally designed to run only in browsers. so every browser what we called javascript engine that cna execute javascript code.
+we can pass javascript code to Node for execution. ECMA script is the specification.
